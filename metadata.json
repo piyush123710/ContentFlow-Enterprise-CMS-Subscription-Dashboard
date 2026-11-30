@@ -1,0 +1,6 @@
+{
+  "name": "ContentFlow — Enterprise CMS & Subscription Dashboard",
+  "description": "Enterprise content management system with multi-role workflows, analytics, subscriptions, and AI-powered publishing tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
